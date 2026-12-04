@@ -22,6 +22,7 @@ New to the topic? Start with [What is post-quantum cryptography?](https://postqu
 - [Is my website quantum-safe?](https://postquantumcryptography.site/is-my-website-quantum-safe) - Browser-based check of whether a connection uses post-quantum key exchange.
 - [PQC readiness check](https://postquantumcryptography.site/pqc-readiness-check) - Short self-assessment that sorts your systems by migration urgency.
 - [Cloudflare PQ test](https://pq.cloudflareresearch.com/) - Shows whether your browser negotiated post-quantum key agreement with Cloudflare.
+- [QuanReady](https://quanready.com/) - Free browser-based scan of a domain for hybrid ML-KEM key exchange, legacy TLS 1.0/1.1, the certificate key and SSH key exchange, explained in plain English.
 - [testssl.sh](https://github.com/testssl/testssl.sh) - Command-line TLS/SSL scanner for auditing what a server offers.
 
 ## Crypto inventory (CBOM)
