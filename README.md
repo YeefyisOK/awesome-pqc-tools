@@ -93,6 +93,8 @@ Step one of every migration plan is knowing where you use public-key cryptograph
 
 ## Embedded and benchmarking
 
+- [Blackcoin-Dev Core ML-DSA-44 benchmarks](https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/src/bench/quantum_crypto.cpp) - Measures individual signature verification and verification across a block at its weight limit in a UTXO node.
+
 - [pqm4](https://github.com/mupq/pqm4) - Post-quantum implementations and benchmarks for ARM Cortex-M4.
 
 ## Standards and guidance
