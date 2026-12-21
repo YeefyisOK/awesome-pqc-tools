@@ -23,6 +23,7 @@ New to the topic? Start with [What is post-quantum cryptography?](https://postqu
 - [PQC readiness check](https://postquantumcryptography.site/pqc-readiness-check) - Short self-assessment that sorts your systems by migration urgency.
 - [Cloudflare PQ test](https://pq.cloudflareresearch.com/) - Shows whether your browser negotiated post-quantum key agreement with Cloudflare.
 - [testssl.sh](https://github.com/testssl/testssl.sh) - Command-line TLS/SSL scanner for auditing what a server offers.
+- [pq-doctor](https://github.com/fakiolinho/pq-doctor) - Offline-first CLI that audits hosts, TLS/SSH endpoints, container images, Kubernetes, cloud configs, packet captures and mobile apps for post-quantum readiness; produces remediation plans and CycloneDX CBOMs.
 
 ## Crypto inventory (CBOM)
 
