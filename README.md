@@ -31,6 +31,7 @@ Step one of every migration plan is knowing where you use public-key cryptograph
 - [CBOMkit](https://github.com/cbomkit/cbomkit) - Toolset for generating and working with a Cryptography Bill of Materials.
 - [sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) - SonarQube plugin that detects cryptographic assets in source code.
 - [CycloneDX](https://github.com/CycloneDX/specification) - OWASP Bill of Materials standard, including the CBOM format for cryptographic assets.
+- [trstctl](https://github.com/ctlplne/trstctl) - Inventories TLS endpoints and host configurations, exports CycloneDX CBOMs and supports post-quantum migration planning in its free, self-hosted core.
 
 ## General-purpose libraries
 
