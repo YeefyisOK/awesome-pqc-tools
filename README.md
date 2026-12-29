@@ -30,6 +30,7 @@ Step one of every migration plan is knowing where you use public-key cryptograph
 
 - [CBOMkit](https://github.com/cbomkit/cbomkit) - Toolset for generating and working with a Cryptography Bill of Materials.
 - [sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) - SonarQube plugin that detects cryptographic assets in source code.
+- [qnsqy-cbom](https://github.com/quantumsequrity/qnsqy-cbom) - Offline command line scanner that finds classical, weak and post-quantum cryptography in files, code, compiled programs and container images, and writes a CBOM.
 - [CycloneDX](https://github.com/CycloneDX/specification) - OWASP Bill of Materials standard, including the CBOM format for cryptographic assets.
 
 ## General-purpose libraries
